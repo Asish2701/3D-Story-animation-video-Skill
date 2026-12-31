@@ -1,0 +1,8 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path')
+const {compile}=require('../battleworld/render.cjs'),base=path.join(__dirname,'../battleworld')
+const plan=()=>JSON.parse(fs.readFileSync(path.join(base,'example.json')))
+test('sample plan maps to recovered scene clips',()=>{const {c,shots}=compile(plan(),base);assert.equal(c.duration,6);assert.equal(shots.length,4);assert.equal(shots[3].end,6);assert.ok(shots.every(s=>fs.existsSync(s.file)&&s.to>s.from))})
+test('catalog resolves every scene',()=>{const cat=JSON.parse(fs.readFileSync(path.join(base,'clips.json')));for(const [name] of Object.entries(cat)){const p=plan();p.shots=[[0,name]];assert.equal(compile(p,base).shots[0].name,name)}})
+test('unknown clips and bad starts rejected',()=>{let p=plan();p.shots=[[0,'does-not-exist']];assert.throws(()=>compile(p,base));p=plan();p.shots[0][0]=.1;assert.throws(()=>compile(p,base))})
+test('custom interval on existing scene compiles',()=>{let p=plan();p.shots=[[0,'custom',{scene:'chase',from:1,to:1.4}]];assert.equal(compile(p,base).shots[0].to,1.4)})
+test('material assets present and WebP signatures valid',()=>{for(let k of ['sand','scale','leather','cloth','rock','metal']){let x=fs.readFileSync(path.join(base,'maps',k+'.webp'));assert.equal(x.subarray(8,12).toString(),'WEBP')}})

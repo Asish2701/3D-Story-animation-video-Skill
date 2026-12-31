@@ -10,3 +10,10 @@ renders/
 *.f32
 frames-*/
 .DS_Store
+
+private/
+.venv/
+__pycache__/
+*.pyc
+*.zip
+

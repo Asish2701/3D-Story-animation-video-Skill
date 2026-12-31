@@ -1,0 +1,23 @@
+{
+  "arena-reveal": {"scene":"chase","from":0,"to":1.45},
+  "armored-hero": {"scene":"chase","from":1.50,"to":2.40},
+  "dinosaur-charge": {"scene":"chase","from":2.42,"to":4.97},
+  "hero-sprint": {"scene":"chase","from":5,"to":6.48},
+  "slide-dodge": {"scene":"chase","from":7.17,"to":8.51},
+  "dinosaur-roar": {"scene":"chase","from":8.55,"to":9.85},
+  "shield-sos": {"scene":"characters","from":4,"to":5.96},
+  "hero-overhead": {"scene":"characters","from":6,"to":7.47},
+  "hero-rises": {"scene":"characters","from":7.5,"to":9.66},
+  "hero-reacts": {"scene":"characters","from":9.70,"to":12.66},
+  "ground-cracks": {"scene":"characters","from":12.71,"to":14.97},
+  "portal-opens": {"scene":"characters","from":15,"to":16.40},
+  "mage-enters": {"scene":"characters","from":16.43,"to":19.28},
+  "mage-dialogue": {"scene":"characters","from":19.35,"to":22.72},
+  "portal-escape": {"scene":"characters","from":22.76,"to":24.17},
+  "planet-shards": {"scene":"cosmos","from":30.34,"to":33.00},
+  "world-rebuilds": {"scene":"cosmos","from":33.02,"to":36.99},
+  "masked-ruler": {"scene":"cosmos","from":26.12,"to":30.20},
+  "ruler-rises": {"scene":"doomFast","from":37.48,"to":40.70},
+  "hero-space": {"scene":"characters","from":50.52,"to":53.53},
+  "mage-space": {"scene":"characters","from":53.60,"to":54.70}
+}

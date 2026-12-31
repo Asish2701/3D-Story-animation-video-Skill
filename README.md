@@ -42,3 +42,11 @@ See [direction notes](skills/cinematic-reels/references/direction.md) and [runne
 ## Privacy and dependencies
 
 Run trusted scene code only. Use a separate working directory for private recordings and outputs. Publishing is separate from rendering. This example includes no personal recordings, character footage or API keys. The browser bundle contains Three.js r170 and geometry helpers under the [Three.js MIT license](skills/cinematic-reels/assets/THREE-LICENSE.txt).
+
+
+## Antigravity — voiceover-only local pipeline
+
+Open this repository in the **local Windows Antigravity IDE**. The `.agents/skills/cinematic-reels/SKILL.md` skill triggers from `/cinematic-reels`. Ask the agent to run `setup-antigravity.ps1` once. Then attach a voiceover and say `/cinematic-reels render my voiceover`.
+
+The `battleworld/` folder contains recovered procedural 3D scenes (arena, dinosaur chase, armored hero, portal traveler, cosmic world fragments and masked ruler), the original shader pipeline, portable material-map copies, word-timed local Whisper transcription, reusable clip catalog, typography, progress/resume and MP4 QA. It generates an original scene plan or targeted code changes for each story. No paid generation API is required; Antigravity model usage limits still apply. See [the workflow](battleworld/WORKFLOW.md). The archived scene predates the final face revision, so this release uses newly modeled faces and compact default texture maps. Full-resolution original maps can be imported privately. It is not a pixel-identical recreation of the final reel.
+
