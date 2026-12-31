@@ -1,0 +1,21 @@
+{
+  "title": "THE LAST GATE",
+  "series": "ASHFALL",
+  "part": 1,
+  "handle": "",
+  "duration": 10,
+  "cover": 4,
+  "shots": [
+    [0, "arrival"], [2.5, "lock"], [5, "dive"], [7.6, "reveal"]
+  ],
+  "captions": [
+    [0.12, 1.2, "In this world,"],
+    [1.2, 2.44, "the sun went out.", "gold"],
+    [2.58, 3.64, "Only one scout"],
+    [3.64, 4.94, "found the gate.", "ice"],
+    [5.05, 6.2, "It sent a signal."],
+    [6.45, 7.5, "Something"],
+    [7.7, 9.65, "answered.", "ice"]
+  ],
+  "effects": [[0.08, "hit"], [2.3, "rush"], [4.88, "ping"], [5.35, "rush"], [7.62, "hit"], [8.5, "ping"]]
+}

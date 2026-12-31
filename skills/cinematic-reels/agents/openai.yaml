@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic Reels"
+  short_description: "Render voice-led vertical 3D stories with Three.js and FFmpeg"
+  default_prompt: "Use $cinematic-reels to turn my narration into a vertical 3D story with synced captions and a matching cover."

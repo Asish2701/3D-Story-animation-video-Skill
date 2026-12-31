@@ -1,0 +1,14 @@
+{
+  "name": "cinematic-reels",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A voice-led vertical 3D storytelling skill for coding agents",
+  "engines": {"node": ">=20"},
+  "dependencies": {"playwright": "^1.55.1"},
+  "scripts": {
+    "test": "node --test tests/plan.test.cjs",
+    "preview": "node skills/cinematic-reels/scripts/reel.cjs skills/cinematic-reels/assets/example.json renders preview",
+    "draft": "node skills/cinematic-reels/scripts/reel.cjs skills/cinematic-reels/assets/example.json renders draft",
+    "render": "node skills/cinematic-reels/scripts/reel.cjs skills/cinematic-reels/assets/example.json renders full"
+  }
+}
