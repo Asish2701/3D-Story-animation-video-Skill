@@ -1,0 +1,12 @@
+node_modules/
+renders/
+.cache/
+*.tmp
+.env*
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.f32
+frames-*/
+.DS_Store
